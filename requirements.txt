@@ -1,1 +1,7 @@
 python-dotenv
+google-genai
+SpeechRecognition
+pyttsx3
+gTTS
+pygame
+requests
